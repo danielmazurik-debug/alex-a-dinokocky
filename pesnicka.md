@@ -1,4 +1,6 @@
-# Alex a Rexo – vianočná pesnička
+# Vianočná pesnička pre Alexa – 3 verzie
+
+## Verzia A: Alex a Rexo (pop-rock, príbeh)
 
 **Štýl (pre Suno):** upbeat children's Christmas pop-rock, energetic 140 bpm, sleigh bells, punchy electric guitar, retro chiptune synth accents, big catchy singalong chorus, kids choir backing vocals, warm friendly male lead vocal, Slovak language, playful dinosaur roar
 
@@ -59,4 +61,95 @@ Hej, hej, Rexo – RRRAAAR!
 
 [Outro]
 Veselé Vianoce, Alex! (RRRAAAR!)
+```
+
+## Verzia B: Turbo Alex (rock s rapom, rýchlosť)
+
+**Štýl:** energetic kids rock with rap verses, 150 bpm, driving drums, crunchy electric guitars, chiptune arcade synth leads, shouted gang vocals, sleigh bells, fun and hype, Slovak language, energetic young male vocal
+
+```
+[Intro]
+(spoken) Pripraviť sa... pozor... ŠTART!
+
+[Verse 1 - rap]
+Volám sa Alex a mám sedem rokov,
+skáčem cez kocky jedným veľkým skokom!
+Kryštály zbieram, mám ich plné vrecká,
+Rexo ide so mnou, cesta je to ľahká!
+
+[Pre-Chorus]
+Tri, dva, jedna – TURBO!
+
+[Chorus]
+Turbo, turbo, Alex letí,
+najrýchlejší zo všetkých detí!
+Rexo reve: RAAAR! – a ide sa,
+cez Vianoce rýchlo ako raketa!
+
+[Verse 2 - rap]
+Malé raptory sa chcú naháňať,
+ja som rýchlejší, nemusím sa báť!
+Hop na pružinu, vysoko letím,
+mame a ockovi z oblakov svietim!
+
+[Pre-Chorus]
+Tri, dva, jedna – TURBO!
+
+[Chorus]
+Turbo, turbo, Alex letí,
+najrýchlejší zo všetkých detí!
+Rexo reve: RAAAR! – a ide sa,
+cez Vianoce rýchlo ako raketa!
+
+[Bridge]
+Sneh padá, zvončeky cinkajú,
+pod stromčekom darčeky čakajú.
+Ale najväčší darček, viem to celkom isto,
+je mama, ocko a môj kamoš Rexo!
+
+[Final Chorus]
+Turbo, turbo, Alex letí,
+najrýchlejší zo všetkých detí!
+Rexo reve: RAAAR! – a ide sa,
+cez Vianoce rýchlo ako raketa!
+
+[Outro]
+(shouted) Turbo Alex! Veselé Vianoce! RAAAR!
+```
+
+## Verzia C: Náš malý hrdina (vianočná balada, spieva mama a ocko)
+
+**Štýl:** warm heartfelt Christmas pop ballad, male and female duet, piano, soft strings, sleigh bells, glockenspiel, magical and gentle, emotional build, 90 bpm, Slovak language
+
+```
+[Verse 1 - female]
+Vločky tíško padajú na náš dom,
+svetielka sa trblietajú nad stromom.
+Ty sa pozeráš von, v očiach iskričky,
+snívaš o T-rexovi, čo dupe cez jedličky.
+
+[Verse 2 - male]
+Si rýchly ako vietor, odvážny ako lev,
+staviaš svety z kociek, poznáš každý dinosaurí rev.
+A keď sa niekedy v noci bojíš tmy,
+vždy pri tebe budeme – mama aj ocko, my.
+
+[Chorus - duet]
+Alex, náš malý hrdina,
+s tebou je šťastná celá rodina.
+Nech sa ti splnia všetky sny,
+veselé Vianoce – ľúbime ťa my!
+
+[Bridge - duet]
+Za oknom žmurká Rexo v čiapke červenej,
+aj on ti zareve: Vianoce šťastné, veselé!
+
+[Final Chorus - duet, big]
+Alex, náš malý hrdina,
+s tebou je šťastná celá rodina.
+Nech sa ti splnia všetky sny,
+veselé Vianoce – ľúbime ťa my!
+
+[Outro - soft]
+Ľúbime ťa my...
 ```
